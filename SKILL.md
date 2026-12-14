@@ -1,5 +1,7 @@
 ---
 name: trello-excel-organizer
+metadata:
+  version: 1.0.0
 description: 從 Trello 看板匯出卡片、保留原始資料並依內容分類成可篩選的 Excel 活頁簿；適用於 Trello 備份、盤點、主題整理及待辦分析。
 ---
 
